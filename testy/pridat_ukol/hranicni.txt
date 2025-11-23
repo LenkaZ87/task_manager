@@ -1,0 +1,50 @@
+TC: Zadání bílých znaků v názvu úkolu
+Popis:
+Ověření, že zadání bílých znaků v názvu úkolu se vyhodnotí jako prázdný název a zadání je opakováno.
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu a umožňuje výběr přidání nového úkolu
+            
+Kroky testu:
+1. Spusťe program
+2. Vyberte přidání nového úkolu
+3. Zadejte název úkolu jako mezeru
+4. Opakujte postup pro tabulátor
+
+Očekávaný výsledek:
+Program informuje, že byl zadán prázdný název úkolu a vyzve k opakování zadání.
+
+Skutečný výsledek:
+Program přidal nový úkol s názvem skládající se z mezery a v druhém případě tabulátoru.
+
+Stav:
+Fail
+
+Poznámky:
+Zde se testují neplatné znaky, které jsou sice v Pythonu použitelné, ale v našem programu nedávají smysl.
+
+TC: Zadání bílých znaků v popisu úkolu
+Popis:
+Ověření, že zadání bílých znaků v popisu úkolu se vyhodnotí jako prázdný název a zadání je opakováno.
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu a umožňuje výběr přidání nového úkolu
+            
+Kroky testu:
+1. Spusťe program
+2. Vyberte přidání nového úkolu
+3. Zadejte název úkolu: úkol
+3. Zadejte popis úkolu jako mezeru
+4. Opakujte postup pro tabulátor
+
+Očekávaný výsledek:
+Program informuje, že byl zadán prázdný popis úkolu a vyzve k opakování zadání.
+
+Skutečný výsledek:
+Program přidal nový úkol s popisem skládající se z mezery a v druhém případě tabulátoru.
+
+Stav:
+Fail
+
+Poznámky:
+Zde se testují neplatné znaky, které jsou sice v Pythonu použitelné, ale v našem programu nedávají v  smysl.

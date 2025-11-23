@@ -1,0 +1,77 @@
+TC: Zobrazení seznamu před ostraněním úkolu
+Popis:
+Ověření, že před zadáváním odstraněného úkolu se zobrazí všechny úkoly
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr odstranění úkolu v hlavním menu.
+            
+Kroky testu:
+1. Spusťe program
+2. Přidejte úkol s názvem "úkol" a popisem "popis"
+3. V hlavní menu zadejte odstranit úkol
+            
+Očekávaný výsledek:
+Zobrazí se seznam úkolů s úkolem "úkol" a popisem "popis" před výběrem čísla úkolu k odstranění.
+
+Skutečný výsledek:
+Zobrazil se seznam úkolů s daným úkolem.
+
+Stav:
+Pass
+
+Poznámky:
+Je to nutné, protože jinak by uživatel musel zadávat po paměti.
+
+
+TC: Odstranění úkolu
+Popis:
+Ověření, že program umožnuje odstranění existujícího úkolu
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr odstranění úkolu v hlavním menu.
+            
+Kroky testu:
+1. Spusťe program
+2. Přidejte úkol s názvem "úkol" a popisem "popis"
+3. V hlavní menu zadejte odstranit úkol
+4. Zadejte 0 pro vybrání 
+5. V hlavní menu si nechte zobrazit všechny úkoly.
+            
+Očekávaný výsledek:
+Úkol byl v seznamu, ale po odstranění tam již není.
+
+Skutečný výsledek:
+Úkol byl v seznamu, ale po odstranění tam již nebyl.
+
+Stav:
+Pass
+
+Poznámky:
+Důležitý test, jedná se o základní funkcionalitu.
+
+TC: Odstranění vybraného úkolu
+Popis:
+Ověření, že program umožňuje odstranění vybraného úkolu
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr odstranění úkolu v hlavním menu.
+            
+Kroky testu:
+1. Spusťe program
+2. Přidejte úkol s názvem "úkol_1" a popisem "popis_1"
+3. Přidejte úkol s názvem "úkol_2" a popisem "popis_2"
+4. V hlavní menu zadejte odstranit úkol
+5. Zadejte 0 pro vybrání odstranění "úkol_1"
+6. V hlavní menu si nechte zobrazit všechny úkoly.
+            
+Očekávaný výsledek:
+V seznamu úkolů je pouzue úkol_2.
+
+Skutečný výsledek:
+V seznamu úkolů zůstal pouze úkol_2.
+
+Stav:
+Pass
+
+Poznámky:
+Důležitý test, jedná se o základní funkcionalitu.

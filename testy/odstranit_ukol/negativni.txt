@@ -1,0 +1,25 @@
+TC: Opakování volby při zadání neplatného úkolu
+Popis:
+Ověření, že program opakuje volbu odstranění při zadání neplatného úkolu
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr odstranění úkolu v hlavním menu.
+
+Kroky testu:
+1. Spusťe program
+2. Přidejte úkol s názvem "úkol_1" a popisem "popis_1"
+4. V hlavní menu zadejte odstranit úkol
+5. Zadejte neplatnou volbu 1
+6. Opakujte pro volby: -1, " ", $
+            
+Očekávaný výsledek:
+Program vyzve k opakování volby
+
+Skutečný výsledek:
+Program vyzval ve všech případech k opakování volby
+
+Stav:
+Pass
+
+Poznámky:
+Ověřuje se, že uživatel má možnost opakovat volbu v případě neplatné volby a program nespadne.

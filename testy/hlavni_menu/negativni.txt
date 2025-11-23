@@ -1,0 +1,49 @@
+TC: Vybrání neexistující možnosti
+
+Popis:
+Ověření, že neplatná volba spustí opakování výběru.
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu
+
+Kroky testu:
+1. Spusťte program
+2. Zadejte neplatnou volbu: 0
+3. Opakujte pro následující volby: 5, -1, ahoj, $
+
+Očekávaný výsledek:
+Program ve všech případech ohlásí neplatnou volbu a výběr je opakován.
+
+Skutečný výsledek:
+Program vše všech případech ohlásil neplatnou volbu a výběr byl opakován.
+
+Stav:
+Pass
+
+Poznámky:
+Umožňuje uživateli v případě jeho chyby opakovat volbu na místo toho, aby program spadnul.
+
+TC: Nevybrání možnosti
+
+Popis:
+Ověření, že nevybrání možnosti spustí opakování výběru
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu
+
+Kroky testu:
+1. Spusťte program
+2. Nic nepište, jen stiskněte enter.
+
+Očekávaný výsledek:
+Program ohlásí neplatnou volbu a výběr je opakován.
+
+Skutečný výsledek:
+Program ohlásil neplatnou volbu a výběr byl opakován.
+
+Stav:
+Pass
+
+Poznámky:
+V případě neplatné volby by program mohl spadnout.
+

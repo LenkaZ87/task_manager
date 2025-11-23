@@ -1,0 +1,22 @@
+TC: Odstranění úkolu i když žádný úkol neexistuje
+Popis:
+Ověření, že program nepustí odstraňování, pokud žádný úkol neexistuje.
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr odstranění úkolu v hlavním menu.
+            
+Kroky testu:
+1. Spusťe program
+3. V hlavní menu zadejte odstranit úkol
+            
+Očekávaný výsledek:
+Program nedovolí odstraňovat z prázdného seznamu úkolů.
+
+Skutečný výsledek:
+Program vypsal prázdný seznam úkolů a vyzval k zadání čísla úkolu. Žádná volba nebyla platná.
+
+Stav:
+Fail
+
+Poznámky:
+Je nutné ověřit, že program nespadne nebo se nedostane do stavu, ze kterého se nedá dostat.

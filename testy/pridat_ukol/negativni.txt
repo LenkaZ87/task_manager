@@ -1,0 +1,47 @@
+TC: Nezadání názvu úkolu při přidávání úkolu
+Popis:
+Ověření, že při nezadání názvu úkolu dojde k opakování zadání
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu a umožňuje výběr přidání nového úkolu
+            
+Kroky testu:
+1. Spusťe program
+2. Vyberte přidání nového úkolu
+3. Zadejte prázdný název úkolu
+
+Očekávaný výsledek:
+Program informuje, že byl zadán prázdný název úkolu a vyzve k opakování zadání.
+
+Skutečný výsledek:
+Došlo k vypsání informace, že byl zadán prázdný název úkolu a vyzval k opakování zadání.
+            
+Stav:
+Pass
+
+Poznámky:
+V případě neplatného vstupu by měl mít uživatel možnost opakovat volbu a program by neměl spadnout.
+
+TC: Nezadání popisu úkolu při přidávání úkolu
+Popis:
+Ověření, že při nezadání popisu úkolu dojde k opakování zadání
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu a umožňuje výběr přidání nového úkolu
+            
+Kroky testu:
+1. Spusťe program
+2. Vyberte přidání nového úkolu
+3. Zadejte název úkolu: úkol
+3. Zadejte prázdný popis úkolu
+
+Očekávaný výsledek:
+Program informuje, že byl zadán prázdný popis úkolu a vyzve k opakování zadání, včetně opakování názvu.
+
+Skutečný výsledek:
+Došlo k vypsání informace, že byl zadán prázdný popis úkolu a vyzval k opakování názvu i popisu.
+            
+Stav:
+Pass
+
+V případě neplatného vstupu by měl mít uživatel možnost opakovat volbu a program by neměl spadnout.

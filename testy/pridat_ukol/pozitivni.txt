@@ -1,0 +1,24 @@
+TC: Přidání úkolu
+Popis:
+Ověření, že uživatel může přidat úkol zadáním názvu a popisu úkolu.
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu a umožňuje výběr přidání nového úkolu
+            
+Kroky testu:
+1. Spusťe program
+2. Vyberte přidání nového úkolu
+3. Zadejte název úkolu: úkol
+4. Zadejte popis úkolu: popis
+
+Očekávaný výsledek:
+Dojde k vypsání informace, že úkol byl přidán.
+
+Skutečný výsledek:
+Došlo k vypsání informace, že úkol byl přidán a zobrazilo se hlavní menu.
+            
+Stav:
+Pass
+
+Poznámky:
+Důležitý případ, základní funkcionalita.

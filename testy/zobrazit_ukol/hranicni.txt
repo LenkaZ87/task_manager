@@ -1,0 +1,22 @@
+TC: Zobrazení prázdného seznamu úkolů
+Popis:
+Ověření, že se zobrazí prázdný seznam úkolů
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr zobrazení všech úkolů.
+            
+Kroky testu:
+1. Spusťe program
+3. V hlavní menu vyberte volbu zobrazení všech úkolů.
+
+Očekávaný výsledek:
+Zobrazí se prázdný seznam úkolů.
+
+Skutečný výsledek:
+Zobrazil se prázdný seznam úkolů.
+            
+Stav:
+Pass
+
+Poznámky:
+I prázdný seznam je validní seznam, který by měl být zobrazitelný. Program by neměl spadnout.

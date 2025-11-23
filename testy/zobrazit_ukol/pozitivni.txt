@@ -1,0 +1,47 @@
+TC: Zobrazení úkolu
+Popis:
+Ověření, že se zobrazí přidaný úkol
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr zobrazení všech úkolů.
+            
+Kroky testu:
+1. Spusťe program
+2. Přidejte úkol s názvem "úkol" a popisem "popis"
+3. V hlavní menu vyberte volbu zobrazení všech úkolů.
+
+Očekávaný výsledek:
+V seznamu úkolu se objeví úkol s názvem "úkol" a popisem "popis".
+
+Skutečný výsledek:
+V seznamui úkolů se objevil úkol s názvem "úkol" a popisem "popis".
+            
+Stav:
+Pass
+
+Poznámky:
+Důležitý test, základní funkcionalita.
+
+TC: Zobrazení dvou úkolů
+Popis:
+Ověření, že se zobrazí dva přidané úkoly
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu, umožňuje přidání nového úkolu a umožňuje výběr zobrazení všech úkolů.
+            
+Kroky testu:
+1. Spusťe program
+2. Přidejte dva úkoly: úkol_1, popis_1 a úkol_2, popis_2
+3. V hlavní menu vyberte volbu zobrazení všech úkolů.
+
+Očekávaný výsledek:
+V seznamu úkolu se objeví úkoly úkol_1, úkol_2 s popisy popis_1 a popis_2.
+
+Skutečný výsledek:
+V seznamu úkolů se objevily úkoly úkol_1, úkol_2 s popisy popis_1 a popis_2.
+            
+Stav:
+Pass
+
+Poznámky:
+Verifikace, že i více úkolů je zobrazitelných a nedochází k přepisování jednoho úkolu.

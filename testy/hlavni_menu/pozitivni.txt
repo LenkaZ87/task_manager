@@ -1,0 +1,114 @@
+TC: Zobrazení hlavního menu 
+Popis:
+Po spuštění programu se zobrazí hlavní menu. Toto menu obsahuje název programu, možnost přidat nový úkol, zobrazit všechny úkoly, odstranit úkol a ukončit program.
+
+Vstupní podmínky:
+N/A
+            
+Kroky testu:
+1. Spusťe program
+2. Ověřte, že menu obsahuje položky uvedené v popisu.
+            
+Očekávaný výsledek:
+Menu obsahuje uvedené položky
+
+Skutečný výsledek:
+Menu obsahuje uvedené položky
+            
+Stav:
+Pass
+
+Poznámky:
+Tento případ je důležitý, protože ověřuje základní navigaci.
+
+TC: Možnost přidání nového úkolu
+Popis:
+Ověření, že volba čísla 1 v hlavním menu správně spustí přidávání úkolu
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu
+
+Kroky testu:
+1. Spusťte program
+2. Ověřte, že zadáním čísla 1 se spustí přidávání úkolu
+
+Očekávaný výsledek:
+Spustí se přidávání úkolu
+
+Skutečný výsledek:
+Spustilo se přidávání úkolu
+
+Stav:
+Pass
+
+Poznámky:
+Ověřuje se volání funkce pridat_ukol.
+
+TC: Možnost zobrazení všech úkolů
+Popis:
+Ověření, že volba čísla 2 v hlavním menu správně spustí zobrazení úkolů
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu
+
+Kroky testu:
+1. Spusťte program
+2. Ověřte, že zadáním čísla 2 se spustí zobrazování úkolů
+
+Očekávaný výsledek:
+Zobrazí se prázdný seznam úkolů
+
+Skutečný výsledek:
+Zobrazily se prázdný seznam úkolů
+
+Stav:
+Pass
+
+Poznámky:
+Ověřuje se to, že se zavolá funkce zobrazit_ukol.
+
+TC: Možnost odstranění úkolu
+Popis:
+Ověření, že volba čísla 3 v hlavní menu spustí odstraňování úkolů
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu
+
+Kroky testu:
+1. Spusťte program
+2. Ověřte, že zadáním čísla 3 se spustí odstraňování úkolů
+
+Očekávaný výsledek:
+Spustí se odstraňování úkolu
+
+Skutečný výsledek:
+Spustilo se odstraňování úkolu
+
+Stav:
+Pass
+
+Poznámky:
+Ověřuje se volání funkce odstranit_ukol.
+
+TC: Možnost ukončení programu
+Popis:
+Ověření, že volba čísla 4 v hlavním menu ukončí program
+
+Vstupní podmínky:
+Program zobrazuje hlavní menu
+
+Kroky testu:
+1. Spusťte program
+2. Ověřte, že zadáním čísla 4 se ukončí program
+
+Očekávaný výsledek:
+Ukončí se program
+
+Skutečný výsledek:
+Program se ukončil
+
+Stav:
+Pass
+
+Poznámky:
+Uživatel musí mít možnost ukončit program.
